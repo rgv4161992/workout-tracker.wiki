@@ -22,7 +22,7 @@ This app helps you track workouts while preventing overtraining through daily re
 - **Multi-Device Access** - Cloud-based, works on phone and desktop
 
 ### Live App
-[https://workout-tracker-two-nu.vercel.app](https://workout-tracker-two-nu.vercel.app)
+[https://workout-tracker-rosy-six.vercel.app](https://workout-tracker-rosy-six.vercel.app)
 
 ## Philosophy
 
