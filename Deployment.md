@@ -2,8 +2,8 @@
 
 ## Current Deployment
 
-**Live URL:** https://workout-tracker-two-nu.vercel.app  
-**GitHub Repo:** https://github.com/yourusername/workout-tracker  
+**Live URL:** https://workout-tracker-rosy-six.vercel.app
+**GitHub Repo:** https://github.com/rgv416992/workout-tracker  
 **Hosting:** Vercel (Free tier)  
 **Database:** Supabase (Free tier)
 
